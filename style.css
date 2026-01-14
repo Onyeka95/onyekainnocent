@@ -17,7 +17,6 @@ body{
 .navbar{
     width: 100%;
     height: 10%;
-    /* background-color: red; */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -71,13 +70,14 @@ body{
     color: rgb(74, 204, 224); 
 }
 .right_menu{
-    width: 50px;
-    height: 50px;
-    background-color: rgb(41, 40, 40);
-    border-radius: 100%;
-    margin-right: 10px;
-    border: 5px solid rgb(0, 255, 234);
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: rgb(0, 255, 234);
     color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    margin-right: 20px;
 }
 .container{
     width: 100%;
@@ -249,6 +249,26 @@ footer > .bottom_menu > li:nth-child(4) > a{
 .work > a:hover{
     color: white;
 }
+.services{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 20px;
+}
+.services > li{
+    color: white;
+}
+.whatsapp{
+    display: flex;
+    flex-direction: column;
+    
+}
+.whatsapp > a{
+    text-decoration: none;
+    color: rgb(74, 204, 224);
+    font-size: 25px;
+}
+
 @media (max-width: 768px) {
 
     .navbar {
